@@ -1,13 +1,15 @@
 {
- "alerts_sent": 1,
+ "alerts_sent": 3,
  "self_dev_pinged": false,
  "segments": {
-  "other": 336.0
+  "other": 352.5
  },
  "recent_titles": [
-  "11:22:05 Chat spike"
+  "11:22:05 Chat spike",
+  "16:01:00 Streamer posted in chat",
+  "16:01:00 Chat spike"
  ],
- "runs": 1,
+ "runs": 2,
  "llm_usd": 0.0,
  "live_seconds": 20401.011716365814,
  "video_id": "sAH4Ohp-810",
