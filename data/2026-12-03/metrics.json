@@ -2,31 +2,35 @@
  "video_id": "sAH4Ohp-810",
  "title": "Jensen Huang Testimony LIVE - 12/3- Stock Market LIVE, Live Trading, Stock News",
  "runs": 1,
- "watched_minutes": 20.1,
- "audio_restarts": 24,
- "audio_downtime_s": 68,
+ "watched_minutes": 40.2,
+ "audio_restarts": 43,
+ "audio_downtime_s": 133,
  "chunks_transcribed": 0,
  "chunks_dropped": 0,
  "transcribe_lag_s": 0.0,
  "whisper_model": "base.en",
- "chat_messages": 263,
+ "chat_messages": 454,
  "chat_errors": 0,
  "chat_peak_per_min": 27,
  "top_chat_tickers": [
   [
    "NVDA",
-   4
+   5
+  ],
+  [
+   "IBM",
+   5
   ],
   [
    "CHAD",
-   2
+   3
   ],
   [
    "APP",
    2
   ],
   [
-   "IBM",
+   "SMCI",
    2
   ],
   [
@@ -68,10 +72,6 @@
   [
    "WDAY",
    1
-  ],
-  [
-   "SMCI",
-   1
   ]
  ],
  "llm_calls": 0,
@@ -79,7 +79,7 @@
  "llm_usd": 0.0,
  "alerts_sent": 0,
  "segments_min": {
-  "other": 19.5
+  "other": 39.0
  },
  "mode": "heuristic"
 }
