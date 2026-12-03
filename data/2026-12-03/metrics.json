@@ -2,20 +2,20 @@
  "video_id": "sAH4Ohp-810",
  "title": "Jensen Huang Testimony LIVE - 12/3- Stock Market LIVE, Live Trading, Stock News",
  "runs": 1,
- "watched_minutes": 80.2,
- "audio_restarts": 80,
- "audio_downtime_s": 248,
+ "watched_minutes": 100.3,
+ "audio_restarts": 98,
+ "audio_downtime_s": 307,
  "chunks_transcribed": 0,
  "chunks_dropped": 0,
  "transcribe_lag_s": 0.0,
  "whisper_model": "base.en",
- "chat_messages": 859,
+ "chat_messages": 970,
  "chat_errors": 0,
  "chat_peak_per_min": 47,
  "top_chat_tickers": [
   [
    "NVDA",
-   6
+   7
   ],
   [
    "IBM",
@@ -26,8 +26,16 @@
    3
   ],
   [
+   "ORCL",
+   3
+  ],
+  [
    "NKE",
    3
+  ],
+  [
+   "NYT",
+   2
   ],
   [
    "APP",
@@ -38,16 +46,16 @@
    2
   ],
   [
-   "ORCL",
-   2
-  ],
-  [
    "GAME",
    2
   ],
   [
-   "NYT",
-   1
+   "INTC",
+   2
+  ],
+  [
+   "TSLA",
+   2
   ],
   [
    "LAES",
@@ -64,14 +72,6 @@
   [
    "SPY",
    1
-  ],
-  [
-   "CRWV",
-   1
-  ],
-  [
-   "MDB",
-   1
   ]
  ],
  "llm_calls": 0,
@@ -79,7 +79,7 @@
  "llm_usd": 0.0,
  "alerts_sent": 1,
  "segments_min": {
-  "other": 81.0
+  "other": 100.5
  },
  "mode": "heuristic"
 }
