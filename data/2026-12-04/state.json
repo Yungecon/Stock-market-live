@@ -1,10 +1,12 @@
 {
- "alerts_sent": 0,
+ "alerts_sent": 1,
  "self_dev_pinged": false,
  "segments": {
-  "other": 58.5
+  "other": 73.5
  },
- "recent_titles": [],
+ "recent_titles": [
+  "17:23:02 Chat spike"
+ ],
  "runs": 1,
  "llm_usd": 0.0,
  "live_seconds": 0,
