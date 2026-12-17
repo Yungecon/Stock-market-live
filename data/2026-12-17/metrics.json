@@ -2,17 +2,25 @@
  "video_id": "cOqvCJEDcVc",
  "title": "ThinkOrSwim better be working by the time I wake - 12/17 Stock Market LIVE, Live Trading, Stock News",
  "runs": 1,
- "watched_minutes": 120.3,
- "audio_restarts": 116,
- "audio_downtime_s": 393,
+ "watched_minutes": 140.3,
+ "audio_restarts": 134,
+ "audio_downtime_s": 453,
  "chunks_transcribed": 0,
  "chunks_dropped": 0,
  "transcribe_lag_s": 0.0,
  "whisper_model": "base.en",
- "chat_messages": 712,
+ "chat_messages": 774,
  "chat_errors": 0,
  "chat_peak_per_min": 29,
  "top_chat_tickers": [
+  [
+   "MU",
+   3
+  ],
+  [
+   "CRDO",
+   2
+  ],
   [
    "USAR",
    1
@@ -64,14 +72,6 @@
   [
    "NFLX",
    1
-  ],
-  [
-   "SNDK",
-   1
-  ],
-  [
-   "SPCX",
-   1
   ]
  ],
  "llm_calls": 0,
@@ -79,7 +79,7 @@
  "llm_usd": 0.0,
  "alerts_sent": 0,
  "segments_min": {
-  "other": 117.0
+  "other": 136.5
  },
  "mode": "heuristic"
 }
