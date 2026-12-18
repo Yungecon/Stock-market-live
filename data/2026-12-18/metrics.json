@@ -2,14 +2,14 @@
  "video_id": "P7gcfq8tuKI",
  "title": "FELIZ EXPIRATION - 12/18 Stock Market LIVE, Live Trading, Stock News",
  "runs": 1,
- "watched_minutes": 200.4,
- "audio_restarts": 191,
- "audio_downtime_s": 568,
+ "watched_minutes": 220.4,
+ "audio_restarts": 210,
+ "audio_downtime_s": 626,
  "chunks_transcribed": 0,
  "chunks_dropped": 0,
  "transcribe_lag_s": 0.0,
  "whisper_model": "base.en",
- "chat_messages": 1196,
+ "chat_messages": 1239,
  "chat_errors": 0,
  "chat_peak_per_min": 92,
  "top_chat_tickers": [
@@ -27,6 +27,10 @@
   ],
   [
    "GGG",
+   2
+  ],
+  [
+   "CHAD",
    2
   ],
   [
@@ -68,10 +72,6 @@
   [
    "ADP",
    1
-  ],
-  [
-   "DJT",
-   1
   ]
  ],
  "llm_calls": 0,
@@ -79,7 +79,7 @@
  "llm_usd": 0.0,
  "alerts_sent": 3,
  "segments_min": {
-  "other": 195.0
+  "other": 210.0
  },
  "mode": "heuristic"
 }
