@@ -1,11 +1,13 @@
 {
- "alerts_sent": 1,
+ "alerts_sent": 3,
  "self_dev_pinged": false,
  "segments": {
-  "other": 174.0
+  "other": 195.0
  },
  "recent_titles": [
-  "13:05:04 Chat spike"
+  "13:05:04 Chat spike",
+  "16:00:48 Streamer posted in chat",
+  "16:01:03 Chat spike"
  ],
  "runs": 1,
  "llm_usd": 0.0,
