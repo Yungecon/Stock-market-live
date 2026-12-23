@@ -1,0 +1,2 @@
+{"time": "16:00:54", "source": "heuristic", "category": "PLAY", "priority": 3, "title": "Streamer posted in chat", "body": "[owner] @TheStockMarket: ggg", "tickers": [], "evidence": "[owner] @TheStockMarket: ggg"}
+{"time": "16:01:04", "source": "heuristic", "category": "CHAT_SPIKE", "priority": 3, "title": "Chat spike", "body": "64 msgs/min vs ~6 normal.", "tickers": [], "evidence": ""}
