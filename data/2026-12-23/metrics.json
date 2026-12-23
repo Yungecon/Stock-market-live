@@ -2,14 +2,14 @@
  "video_id": "jGwna_F1jWs",
  "title": "HOLIDAY SZN - 12/23 Stock Market LIVE, Live Trading, Stock News",
  "runs": 1,
- "watched_minutes": 80.2,
- "audio_restarts": 79,
- "audio_downtime_s": 269,
+ "watched_minutes": 100.3,
+ "audio_restarts": 98,
+ "audio_downtime_s": 330,
  "chunks_transcribed": 0,
  "chunks_dropped": 0,
  "transcribe_lag_s": 0.0,
  "whisper_model": "base.en",
- "chat_messages": 428,
+ "chat_messages": 532,
  "chat_errors": 0,
  "chat_peak_per_min": 28,
  "top_chat_tickers": [
@@ -32,6 +32,14 @@
   [
    "INTC",
    1
+  ],
+  [
+   "HD",
+   1
+  ],
+  [
+   "GPRO",
+   1
   ]
  ],
  "llm_calls": 0,
@@ -39,7 +47,7 @@
  "llm_usd": 0.0,
  "alerts_sent": 0,
  "segments_min": {
-  "other": 78.0
+  "other": 97.5
  },
  "mode": "heuristic"
 }
