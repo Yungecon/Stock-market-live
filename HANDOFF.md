@@ -81,3 +81,4 @@ wrap rewrites it. Edit it by hand any time — your edits win.
 - 2026-12-21: plain wrap (no LLM). 0 alerts, 0 trade pings.
 - 2026-12-22: plain wrap (no LLM). 0 alerts, 0 trade pings.
 - 2026-12-23: plain wrap (no LLM). 0 alerts, 0 trade pings.
+- 2026-12-24: plain wrap (no LLM). 0 alerts, 0 trade pings.
